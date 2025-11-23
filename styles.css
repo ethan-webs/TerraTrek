@@ -1,0 +1,712 @@
+/* TerraTrek Landing Page Styles */
+
+/* Color Variables */
+:root {
+    --dark-green: #1B4332;
+    --sand-beige: #FEFAE0;
+    --orange-cta: #E76F51;
+    --light-green: #2D5A3D;
+    --accent-green: #40916C;
+    --text-dark: #2D3436;
+    --white: #FFFFFF;
+    --gray-light: #F8F9FA;
+    --shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--dark-green);
+    color: var(--sand-beige);
+    line-height: 1.6;
+}
+
+/* Top Bar */
+.top-bar {
+    background-color: var(--light-green);
+    padding: 8px 0;
+    font-size: 14px;
+    border-bottom: 1px solid var(--accent-green);
+}
+
+.top-bar-text {
+    color: var(--sand-beige);
+    font-weight: 500;
+}
+
+/* Header */
+.header {
+    background-color: var(--dark-green);
+    padding: 15px 0;
+    box-shadow: 0 2px 10px var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--sand-beige);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.brand-icon {
+    color: var(--orange-cta);
+    margin-right: 10px;
+    font-size: 28px;
+}
+
+.brand-text {
+    color: var(--sand-beige);
+}
+
+.navbar-nav .nav-link {
+    color: var(--sand-beige);
+    font-weight: 500;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--orange-cta);
+}
+
+.navbar-toggler {
+    border-color: var(--sand-beige);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28254, 250, 224, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, rgba(27, 67, 50, 0.8), rgba(45, 90, 61, 0.7), rgba(64, 145, 108, 0.6)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><defs><linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%23FEFAE0;stop-opacity:0.9" /><stop offset="30%" style="stop-color:%23E76F51;stop-opacity:0.7" /><stop offset="70%" style="stop-color:%2340916C;stop-opacity:0.8" /><stop offset="100%" style="stop-color:%231B4332;stop-opacity:1" /></linearGradient><linearGradient id="mountain1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%23E76F51;stop-opacity:0.8" /><stop offset="100%" style="stop-color:%232D5A3D;stop-opacity:1" /></linearGradient><linearGradient id="mountain2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%2340916C;stop-opacity:0.9" /><stop offset="100%" style="stop-color:%231B4332;stop-opacity:1" /></linearGradient></defs><rect width="1200" height="800" fill="url(%23sky)"/><polygon points="0,800 0,500 150,400 300,300 450,350 600,250 750,300 900,200 1050,250 1200,150 1200,800" fill="url(%23mountain1)"/><polygon points="0,800 0,600 200,500 400,400 600,450 800,350 1000,400 1200,300 1200,800" fill="url(%23mountain2)"/><circle cx="300" cy="200" r="80" fill="%23FEFAE0" opacity="0.9"/><circle cx="900" cy="150" r="60" fill="%23FEFAE0" opacity="0.7"/></svg>');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent 30%, rgba(231, 111, 81, 0.1) 50%, transparent 70%);
+    animation: heroShimmer 8s ease-in-out infinite;
+}
+
+@keyframes heroShimmer {
+    0%, 100% { transform: translateX(-100%); }
+    50% { transform: translateX(100%); }
+}
+
+.hero-content {
+    width: 100%;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: var(--sand-beige);
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    color: var(--sand-beige);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--orange-cta);
+    border-color: var(--orange-cta);
+    color: var(--white);
+    font-weight: 600;
+    padding: 12px 30px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-primary:hover {
+    background-color: #d55a3f;
+    border-color: #d55a3f;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(231, 111, 81, 0.4);
+}
+
+.btn-outline-primary {
+    border-color: var(--orange-cta);
+    color: var(--orange-cta);
+    background-color: transparent;
+    font-weight: 600;
+    padding: 10px 25px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--orange-cta);
+    border-color: var(--orange-cta);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.cta-button {
+    font-size: 1.1rem;
+    padding: 15px 40px;
+}
+
+/* Section Titles */
+.section-title {
+    color: var(--sand-beige);
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Gear Categories */
+.gear-categories {
+    background-color: var(--light-green);
+}
+
+.gear-card {
+    background-color: var(--dark-green);
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 2px solid transparent;
+    height: 100%;
+}
+
+.gear-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    border-color: var(--orange-cta);
+}
+
+.gear-image {
+    margin-bottom: 20px;
+}
+
+.gear-icon {
+    font-size: 3rem;
+    color: var(--orange-cta);
+}
+
+.gear-card h3 {
+    color: var(--sand-beige);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.gear-card p {
+    color: var(--sand-beige);
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+/* Gear Checklist */
+.gear-checklist {
+    background-color: var(--dark-green);
+}
+
+.checklist-container {
+    background-color: var(--light-green);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.checklist-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.checklist-header h3 {
+    color: var(--sand-beige);
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.checklist-header p {
+    color: var(--sand-beige);
+    opacity: 0.8;
+}
+
+.checklist-items {
+    margin-bottom: 30px;
+}
+
+.checklist-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: var(--dark-green);
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.checklist-item:hover {
+    background-color: var(--accent-green);
+}
+
+.checklist-checkbox {
+    margin-right: 15px;
+    transform: scale(1.2);
+    accent-color: var(--orange-cta);
+}
+
+.checklist-item label {
+    color: var(--sand-beige);
+    font-weight: 500;
+    cursor: pointer;
+    flex: 1;
+}
+
+.checklist-progress {
+    text-align: center;
+}
+
+.progress {
+    height: 20px;
+    background-color: var(--dark-green);
+    border-radius: 10px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background-color: var(--orange-cta);
+    transition: width 0.5s ease;
+}
+
+.progress-text {
+    color: var(--sand-beige);
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Trail Selector */
+.trail-selector {
+    background-color: var(--light-green);
+}
+
+.trail-selector-container {
+    background-color: var(--dark-green);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.difficulty-options {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.difficulty-btn {
+    background-color: var(--light-green);
+    border: 2px solid var(--accent-green);
+    color: var(--sand-beige);
+    padding: 15px 25px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 100px;
+}
+
+.difficulty-btn:hover {
+    background-color: var(--accent-green);
+    transform: translateY(-3px);
+}
+
+.difficulty-btn.active {
+    background-color: var(--orange-cta);
+    border-color: var(--orange-cta);
+    color: var(--white);
+}
+
+.difficulty-btn i {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.trail-details {
+    background-color: var(--light-green);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+}
+
+.trail-details h3 {
+    color: var(--sand-beige);
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.trail-details p {
+    color: var(--sand-beige);
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.trail-details ul {
+    list-style: none;
+    padding: 0;
+}
+
+.trail-details li {
+    color: var(--sand-beige);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+/* App Section */
+.app-section {
+    background-color: var(--dark-green);
+}
+
+.app-description {
+    color: var(--sand-beige);
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.app-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.app-features li {
+    color: var(--sand-beige);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+}
+
+.app-features i {
+    color: var(--orange-cta);
+    margin-right: 15px;
+    font-size: 1.3rem;
+    width: 25px;
+}
+
+.app-mockup {
+    text-align: center;
+    padding: 40px;
+}
+
+.app-icon {
+    font-size: 8rem;
+    color: var(--orange-cta);
+    opacity: 0.8;
+}
+
+/* Adventure Stories */
+.adventure-stories {
+    background-color: var(--light-green);
+}
+
+.story-card {
+    background-color: var(--dark-green);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.story-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.story-image {
+    background: linear-gradient(135deg, var(--accent-green), var(--orange-cta));
+    padding: 40px;
+    text-align: center;
+}
+
+.story-icon {
+    font-size: 3rem;
+    color: var(--white);
+}
+
+.story-content {
+    padding: 25px;
+}
+
+.story-content h3 {
+    color: var(--sand-beige);
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.story-content p {
+    color: var(--sand-beige);
+    opacity: 0.9;
+    margin-bottom: 15px;
+}
+
+.story-link {
+    color: var(--orange-cta);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.story-link:hover {
+    color: #d55a3f;
+}
+
+/* Testimonials */
+.testimonials {
+    background-color: var(--dark-green);
+}
+
+.testimonial-card {
+    background-color: var(--light-green);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+}
+
+.testimonial-content {
+    margin-bottom: 20px;
+}
+
+.testimonial-content p {
+    color: var(--sand-beige);
+    font-style: italic;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.testimonial-author strong {
+    color: var(--sand-beige);
+    font-size: 1.1rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.testimonial-author span {
+    color: var(--orange-cta);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--light-green);
+    border-top: 3px solid var(--orange-cta);
+}
+
+.footer h5 {
+    color: var(--sand-beige);
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.footer p {
+    color: var(--sand-beige);
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: var(--sand-beige);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+.footer-links a:hover {
+    color: var(--orange-cta);
+}
+
+.footer-links i {
+    margin-right: 10px;
+    width: 20px;
+    color: var(--orange-cta);
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: var(--dark-green);
+    color: var(--sand-beige);
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: var(--orange-cta);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* Bottom Bar */
+.bottom-bar {
+    background-color: var(--dark-green);
+    padding: 15px 0;
+    border-top: 1px solid var(--accent-green);
+}
+
+.bottom-bar p {
+    color: var(--sand-beige);
+    margin: 0;
+    opacity: 0.8;
+}
+
+.bottom-bar a {
+    color: var(--orange-cta);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.bottom-bar a:hover {
+    color: #d55a3f;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .difficulty-options {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .difficulty-btn {
+        width: 200px;
+    }
+    
+    .checklist-container,
+    .trail-selector-container {
+        padding: 25px;
+    }
+    
+    .app-icon {
+        font-size: 5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .gear-card,
+    .story-card,
+    .testimonial-card {
+        margin-bottom: 20px;
+    }
+    
+    .checklist-container,
+    .trail-selector-container {
+        padding: 20px;
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark-green);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--orange-cta);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #d55a3f;
+}

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TerraTrek - Equip Your Adventure</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <span class="top-bar-text">Free Shipping on Orders $50+</span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <span class="top-bar-text">Trail Conditions</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="fas fa-mountain brand-icon"></i>
+                    <span class="brand-text">TerraTrek</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#gear">Gear</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#app">App</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#trails">Trails</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#stories">Stories</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <h1 class="hero-title">Equip Your Adventure</h1>
+                        <p class="hero-subtitle">Discover premium outdoor gear and explore the world's most breathtaking trails</p>
+                        <button class="btn btn-primary btn-lg cta-button">Shop Latest Gear</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gear Categories -->
+    <section id="gear" class="gear-categories py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Gear Categories</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="gear-card">
+                        <div class="gear-image">
+                            <i class="fas fa-hiking gear-icon"></i>
+                        </div>
+                        <h3>Hiking</h3>
+                        <p>Essential gear for every trail adventure</p>
+                        <button class="btn btn-outline-primary">Explore Hiking Gear</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="gear-card">
+                        <div class="gear-image">
+                            <i class="fas fa-campground gear-icon"></i>
+                        </div>
+                        <h3>Camping</h3>
+                        <p>Everything you need for the perfect campsite</p>
+                        <button class="btn btn-outline-primary">Explore Camping Gear</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="gear-card">
+                        <div class="gear-image">
+                            <i class="fas fa-mountain gear-icon"></i>
+                        </div>
+                        <h3>Climbing</h3>
+                        <p>Professional climbing equipment for all levels</p>
+                        <button class="btn btn-outline-primary">Explore Climbing Gear</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Gear Checklist -->
+    <section class="gear-checklist py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Gear Checklist</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="checklist-container">
+                        <div class="checklist-header">
+                            <h3>Essential Hiking Gear</h3>
+                            <p>Check off items as you pack for your adventure</p>
+                        </div>
+                        <div class="checklist-items">
+                            <div class="checklist-item">
+                                <input type="checkbox" id="backpack" class="checklist-checkbox">
+                                <label for="backpack">Backpack (30-50L)</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="water" class="checklist-checkbox">
+                                <label for="water">Water bottles/hydration system</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="food" class="checklist-checkbox">
+                                <label for="food">Trail snacks and meals</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="navigation" class="checklist-checkbox">
+                                <label for="navigation">Map and compass/GPS</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="clothing" class="checklist-checkbox">
+                                <label for="clothing">Weather-appropriate clothing</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="firstaid" class="checklist-checkbox">
+                                <label for="firstaid">First aid kit</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="headlamp" class="checklist-checkbox">
+                                <label for="headlamp">Headlamp/flashlight</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="emergency" class="checklist-checkbox">
+                                <label for="emergency">Emergency shelter</label>
+                            </div>
+                        </div>
+                        <div class="checklist-progress">
+                            <div class="progress">
+                                <div class="progress-bar" role="progressbar" style="width: 0%"></div>
+                            </div>
+                            <p class="progress-text">0 of 8 items packed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trail Difficulty Selector -->
+    <section class="trail-selector py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Find Your Perfect Trail</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="trail-selector-container">
+                        <div class="difficulty-options">
+                            <button class="difficulty-btn active" data-difficulty="easy">
+                                <i class="fas fa-seedling"></i>
+                                <span>Easy</span>
+                            </button>
+                            <button class="difficulty-btn" data-difficulty="moderate">
+                                <i class="fas fa-mountain"></i>
+                                <span>Moderate</span>
+                            </button>
+                            <button class="difficulty-btn" data-difficulty="hard">
+                                <i class="fas fa-mountain"></i>
+                                <span>Hard</span>
+                            </button>
+                            <button class="difficulty-btn" data-difficulty="expert">
+                                <i class="fas fa-mountain"></i>
+                                <span>Expert</span>
+                            </button>
+                        </div>
+                        <div class="trail-info">
+                            <div id="trail-details" class="trail-details">
+                                <h3>Easy Trails</h3>
+                                <p>Perfect for beginners and families. Well-maintained paths with minimal elevation gain.</p>
+                                <ul>
+                                    <li>Distance: 1-3 miles</li>
+                                    <li>Elevation gain: 0-500 ft</li>
+                                    <li>Time: 1-2 hours</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The App Section -->
+    <section id="app" class="app-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">The TerraTrek App</h2>
+                    <p class="app-description">Navigate with confidence using our comprehensive trail mapping system. Download maps for offline use and never lose your way, even in the most remote locations.</p>
+                    <ul class="app-features">
+                        <li><i class="fas fa-map-marked-alt"></i> Detailed trail maps</li>
+                        <li><i class="fas fa-download"></i> Offline navigation</li>
+                        <li><i class="fas fa-weather-sun"></i> Real-time weather updates</li>
+                        <li><i class="fas fa-users"></i> Community reviews</li>
+                    </ul>
+                    <button class="btn btn-primary">Download App</button>
+                </div>
+                <div class="col-lg-6">
+                    <div class="app-mockup">
+                        <i class="fas fa-mobile-alt app-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adventure Stories -->
+    <section id="stories" class="adventure-stories py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Adventure Stories</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="story-card">
+                        <div class="story-image">
+                            <i class="fas fa-mountain story-icon"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>Summit Success</h3>
+                            <p>Sarah's journey to the top of Mount Whitney using TerraTrek gear...</p>
+                            <a href="#" class="story-link">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="story-card">
+                        <div class="story-image">
+                            <i class="fas fa-campground story-icon"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>Wilderness Camping</h3>
+                            <p>Mike's 5-day solo camping adventure in the backcountry...</p>
+                            <a href="#" class="story-link">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="story-card">
+                        <div class="story-image">
+                            <i class="fas fa-hiking story-icon"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>Trail Discovery</h3>
+                            <p>Emma finds hidden gems on the Pacific Crest Trail...</p>
+                            <a href="#" class="story-link">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">What Adventurers Say</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"TerraTrek gear has never let me down. From day hikes to week-long expeditions, their equipment is reliable and durable."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <strong>Alex Chen</strong>
+                            <span>Professional Guide</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The TerraTrek app saved our trip when we got lost in the wilderness. The offline maps are a game-changer!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <strong>Maria Rodriguez</strong>
+                            <span>Adventure Photographer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Quality gear that lasts. I've been using my TerraTrek backpack for three years and it's still going strong."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <strong>David Thompson</strong>
+                            <span>Mountain Climber</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>About TerraTrek</h5>
+                    <p>Your trusted partner in outdoor adventure. We provide premium gear and tools to help you explore the world safely and confidently.</p>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#gear">Gear</a></li>
+                        <li><a href="#app">App</a></li>
+                        <li><a href="#trails">Trails</a></li>
+                        <li><a href="#stories">Stories</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact</h5>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> info@terratrek.com</li>
+                        <li><i class="fas fa-phone"></i> 1-800-TERRA-TREK</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Boulder, CO</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>&copy; 2025 TerraTrek. Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer">RiverTheme</a>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
